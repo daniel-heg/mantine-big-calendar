@@ -1,9 +1,9 @@
 import React from 'react';
-import { TestComponent } from 'mantine-extension-template';
+import { TestComponent } from 'mantine-big-calendar';
 import { MantineDemo } from '@mantinex/demo';
 
 const code = `
-import { TestComponent } from 'mantine-extension-template';
+import { TestComponent } from 'mantine-big-calendar';
 
 function Demo() {
   return <TestComponent{{props}} />;

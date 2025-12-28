@@ -1,5 +1,5 @@
 export interface PackageData {
-  /** Package name as in npm, for example, `mantine-extension-template` */
+  /** Package name as in npm, for example, `mantine-big-calendar` */
   packageName: string;
 
   /** Description of the package, displayed below the title in documentation */
@@ -25,15 +25,13 @@ export interface PackageData {
 }
 
 export const PACKAGE_DATA: PackageData = {
-  packageName: 'mantine-extension-template',
-  packageDescription:
-    'A template for mantine extensions, includes full setup for package development and documentation',
-  mdxFileUrl:
-    'https://github.com/rtivital/mantine-extension-template/blob/master/docs/pages/index.mdx',
-  repositoryUrl: 'https://github.com/rtivital/mantine-extension-template',
-  licenseUrl: 'https://github.com/rtivital/mantine-extension-template/blob/master/LICENSE',
+  packageName: 'mantine-big-calendar',
+  packageDescription: '',
+  mdxFileUrl: 'https://github.com/daniel-heg/mantine-big-calendar/blob/master/docs/pages/index.mdx',
+  repositoryUrl: 'https://github.com/daniel-heg/mantine-big-calendar',
+  licenseUrl: 'https://github.com/daniel-heg/mantine-big-calendar/blob/master/LICENSE',
   author: {
-    name: 'Vitaly Rtishchev',
-    githubUsername: 'rtivital',
+    name: 'Daniel Hegedüs',
+    githubUsername: 'daniel-heg',
   },
 };

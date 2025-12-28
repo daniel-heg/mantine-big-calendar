@@ -1,8 +1,8 @@
 {
-  "name": "mantine-big-calendar",
+  "name": "mantine-week-calendar",
   "version": "0.1.0",
   "description": "A template for Mantine extensions",
-  "homepage": "https://github.com/daniel-heg/mantine-big-calendar#readme",
+  "homepage": "https://github.com/daniel-heg/mantine-week-calendar#readme",
   "packageManager": "yarn@4.0.1",
   "license": "MIT",
   "author": "Daniel Hegedüs <daniel@hegedu.es>",
@@ -27,12 +27,12 @@
     "./styles.css": "./dist/styles.css",
     "./styles.layer.css": "./dist/styles.layer.css"
   },
-  "repository": "https://github.com/daniel-heg/mantine-big-calendar.git",
+  "repository": "https://github.com/daniel-heg/mantine-week-calendar.git",
   "peerDependencies": {
     "@mantine/core": ">=7.0.0",
     "@mantine/hooks": ">=7.0.0",
     "react": "^18.x || ^19.x",
     "react-dom": "^18.x || ^19.x"
   },
-  "bugs": "https://github.com/daniel-heg/mantine-big-calendar/issues"
+  "bugs": "https://github.com/daniel-heg/mantine-week-calendar/issues"
 }

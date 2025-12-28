@@ -8,7 +8,7 @@
     "package"
   ],
   "repository": {
-    "url": "https://github.com/daniel-heg/mantine-big-calendar",
+    "url": "https://github.com/daniel-heg/mantine-week-calendar",
     "type": "git"
   },
   "scripts": {

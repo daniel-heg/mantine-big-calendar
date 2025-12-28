@@ -6616,7 +6616,7 @@ __metadata:
     "@types/node": "npm:^22.15.24"
     "@types/react": "npm:^19"
     "@types/react-dom": "npm:^19"
-    mantine-big-calendar: "workspace:*"
+    mantine-week-calendar: "workspace:*"
     next: "npm:15.3.2"
     react: "npm:19.1.0"
     react-dom: "npm:19.1.0"
@@ -9992,9 +9992,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mantine-big-calendar@workspace:*, mantine-big-calendar@workspace:package":
+"mantine-week-calendar@workspace:*, mantine-week-calendar@workspace:package":
   version: 0.0.0-use.local
-  resolution: "mantine-big-calendar@workspace:package"
+  resolution: "mantine-week-calendar@workspace:package"
   peerDependencies:
     "@mantine/core": ">=7.0.0"
     "@mantine/hooks": ">=7.0.0"

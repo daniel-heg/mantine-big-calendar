@@ -5,3 +5,11 @@ export type {
   TestComponentFactory,
   TestComponentStylesNames,
 } from './TestComponent';
+
+export { Timetable } from './Timetable/Timetable';
+export {
+  TimetableProps,
+  TimetableCssVariables,
+  TimetableFactory,
+  TimetableStylesNames,
+} from './Timetable/Timetable';

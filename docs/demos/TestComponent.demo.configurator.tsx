@@ -1,9 +1,9 @@
 import React from 'react';
-import { TestComponent } from 'mantine-week-calendar';
+import { TestComponent } from 'mantine-timetable';
 import { MantineDemo } from '@mantinex/demo';
 
 const code = `
-import { TestComponent } from 'mantine-week-calendar';
+import { TestComponent } from 'mantine-timetable';
 
 function Demo() {
   return <TestComponent{{props}} />;

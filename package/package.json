@@ -1,8 +1,8 @@
 {
-  "name": "mantine-week-calendar",
+  "name": "mantine-timetable",
   "version": "0.1.0",
   "description": "A template for Mantine extensions",
-  "homepage": "https://github.com/daniel-heg/mantine-week-calendar#readme",
+  "homepage": "https://github.com/daniel-heg/mantine-timetable#readme",
   "packageManager": "yarn@4.0.1",
   "license": "MIT",
   "author": "Daniel Hegedüs <daniel@hegedu.es>",
@@ -27,12 +27,13 @@
     "./styles.css": "./dist/styles.css",
     "./styles.layer.css": "./dist/styles.layer.css"
   },
-  "repository": "https://github.com/daniel-heg/mantine-week-calendar.git",
+  "repository": "https://github.com/daniel-heg/mantine-timetable.git",
   "peerDependencies": {
     "@mantine/core": ">=7.0.0",
     "@mantine/hooks": ">=7.0.0",
+    "dayjs": "^1.11.x",
     "react": "^18.x || ^19.x",
     "react-dom": "^18.x || ^19.x"
   },
-  "bugs": "https://github.com/daniel-heg/mantine-week-calendar/issues"
+  "bugs": "https://github.com/daniel-heg/mantine-timetable/issues"
 }

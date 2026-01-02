@@ -1,5 +1,5 @@
 export interface PackageData {
-  /** Package name as in npm, for example, `mantine-week-calendar` */
+  /** Package name as in npm, for example, `mantine-timetable` */
   packageName: string;
 
   /** Description of the package, displayed below the title in documentation */
@@ -25,11 +25,11 @@ export interface PackageData {
 }
 
 export const PACKAGE_DATA: PackageData = {
-  packageName: 'mantine-week-calendar',
+  packageName: 'mantine-timetable',
   packageDescription: '',
-  mdxFileUrl: 'https://github.com/daniel-heg/mantine-week-calendar/blob/master/docs/pages/index.mdx',
-  repositoryUrl: 'https://github.com/daniel-heg/mantine-week-calendar',
-  licenseUrl: 'https://github.com/daniel-heg/mantine-week-calendar/blob/master/LICENSE',
+  mdxFileUrl: 'https://github.com/daniel-heg/mantine-timetable/blob/master/docs/pages/index.mdx',
+  repositoryUrl: 'https://github.com/daniel-heg/mantine-timetable',
+  licenseUrl: 'https://github.com/daniel-heg/mantine-timetable/blob/master/LICENSE',
   author: {
     name: 'Daniel Hegedüs',
     githubUsername: 'daniel-heg',

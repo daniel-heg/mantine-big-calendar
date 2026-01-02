@@ -1,4 +1,4 @@
-import type { TestComponentFactory } from 'mantine-week-calendar';
+import type { TestComponentFactory } from 'mantine-timetable';
 import type { StylesApiData } from '../components/styles-api.types';
 
 export const TestComponentStylesApi: StylesApiData<TestComponentFactory> = {
